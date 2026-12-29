@@ -8,7 +8,7 @@ create table contatos(
     ddd int not null,
     telefone varchar(9) not null,
     data_nasc date null,
-    email varchar(30) null,
+    email varchar(50) null,
     primary key(idContato)
     
 );
@@ -34,5 +34,3 @@ select * from contatos;
 
 alter table contatos
 add ativo smallint null after email;
-
-
