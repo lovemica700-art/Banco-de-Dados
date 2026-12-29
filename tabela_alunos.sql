@@ -1,6 +1,3 @@
--- Atividade 2: tabela de alunos
--- Autora: Lovemika Cilus
-
 create database if not exists auladeBD1;
 use auladeBD1;
 
