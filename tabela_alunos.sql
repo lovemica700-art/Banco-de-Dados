@@ -1,4 +1,7 @@
-create database auladeBD1;
+-- Atividade 2: tabela de alunos
+-- Autora: Lovemika Cilus
+
+create database if not exists auladeBD1;
 use auladeBD1;
 
 create table AlunosBD(
@@ -26,11 +29,5 @@ where idAluno = 2;
 select * from AlunosBD;
 
 delete from AlunosBD
-where idAlunos = 1;
-
-
-/*ESTE É UM COMENTARIO DE VÁRIAS LINHAS*/
-# comentario de uma linha
--- comentario de uma linha
-
+where idAluno = 1;
 
